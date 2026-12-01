@@ -1,11 +1,13 @@
-use crate::solutions::day_01::Inventory;
 use crate::day::Solution;
+use crate::solutions::day_01::Inventory;
 
 // NOTE: do not remove the '// day x::' it will break importing the day with the cli.
 
 #[test]
 fn day_01() {
-    todo!(); // day 1::
+    let mut solution = Inventory::new(include_str!("input/01_test.txt"));
+    assert_eq!(solution.part_one(), 186276);
+    assert_eq!(solution.part_two(), 193050);
 }
 
 #[test]
