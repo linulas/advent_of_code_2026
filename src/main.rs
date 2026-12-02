@@ -1,3 +1,4 @@
+use solutions::day_02::Robot;
 use solutions::day_01::Inventory;
 use crate::day::print_day;
 use std::env;
@@ -33,7 +34,7 @@ fn main() {
 
     match number {
         1 => print_day(1, Inventory::new(include_str!("input/01.txt"))),
-        2 => todo!(),
+        2 => print_day(2, Robot::new(include_str!("input/02.txt"))),
         3 => todo!(),
         4 => todo!(),
         5 => todo!(),

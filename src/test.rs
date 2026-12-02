@@ -1,5 +1,6 @@
 use crate::day::Solution;
 use crate::solutions::day_01::Inventory;
+use crate::solutions::day_02::Robot;
 
 // NOTE: do not remove the '// day x::' it will break importing the day with the cli.
 
@@ -12,7 +13,10 @@ fn day_01() {
 
 #[test]
 fn day_02() {
-    todo!(); // day 2::
+    let mut solution = Robot::new(include_str!("input/02_test.txt"));
+    assert_eq!(solution.part_one(), 16);
+    solution = Robot::new("rybryb");
+    assert_eq!(solution.part_two(), 32);
 }
 
 #[test]
