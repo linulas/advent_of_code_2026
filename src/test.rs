@@ -1,3 +1,4 @@
+use crate::solutions::day_04::Containers;
 // vim:foldmethod=marker
 use crate::day::Solution;
 use crate::solutions::day_01::Inventory;
@@ -167,7 +168,10 @@ fn day_03() {
 
 #[test]
 fn day_04() {
-    todo!(); // day 4::
+    let mut solution = Containers::new(include_str!("input/04_test.txt"));
+    assert_eq!(solution.part_one(), 16);
+    solution = Containers::new(include_str!("input/04_test_2.txt"));
+    assert_eq!(solution.part_two(), 16);
 }
 
 #[test]

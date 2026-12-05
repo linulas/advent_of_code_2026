@@ -1,3 +1,4 @@
+use solutions::day_04::Containers;
 use solutions::day_03::Forrest;
 use solutions::day_02::Robot;
 use solutions::day_01::Inventory;
@@ -37,7 +38,7 @@ fn main() {
         1 => print_day(1, Inventory::new(include_str!("input/01.txt"))),
         2 => print_day(2, Robot::new(include_str!("input/02.txt"))),
         3 => print_day(3, Forrest::new(include_str!("input/03.txt"))),
-        4 => todo!(),
+        4 => print_day(4, Containers::new(include_str!("input/04.txt"))),
         5 => todo!(),
         6 => todo!(),
         7 => todo!(),
