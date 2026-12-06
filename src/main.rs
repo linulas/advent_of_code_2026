@@ -1,3 +1,4 @@
+use solutions::day_05::FancyMicrowave;
 use solutions::day_04::Containers;
 use solutions::day_03::Forrest;
 use solutions::day_02::Robot;
@@ -39,7 +40,7 @@ fn main() {
         2 => print_day(2, Robot::new(include_str!("input/02.txt"))),
         3 => print_day(3, Forrest::new(include_str!("input/03.txt"))),
         4 => print_day(4, Containers::new(include_str!("input/04.txt"))),
-        5 => todo!(),
+        5 => print_day(5, FancyMicrowave::new(include_str!("input/05.txt"))),
         6 => todo!(),
         7 => todo!(),
         8 => todo!(),
